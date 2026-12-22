@@ -67,9 +67,13 @@ h3 { font-size: 1.05rem; }
 .quick-links span { color: var(--blue); }
 .overview { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(27px, 6vw, 76px); }
 .overview-list, .step-tiles, .check-list, .timeline { list-style: none; padding: 0; }
-.overview-list { margin-block: 16px; }
-.overview-list li { border-bottom: 1px solid var(--line); padding-block: 12px; }
-.overview-list li:first-child { border-top: 1px solid var(--line); }
+.overview-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; margin-block: 16px; }
+.overview-list a { display: block; height: 100%; padding: 12px 10px; border: 1px solid var(--line); border-radius: 5px; text-decoration: none; transition: background-color 180ms ease, border-color 180ms ease; }
+.overview-list a:hover { background: #f4f8fb; border-color: #9db8cc; }
+.overview-list h3 { color: var(--navy); font-size: .93rem; line-height: 1.23; }
+.service-icon { display: block; width: 44px; height: 44px; object-fit: contain; }
+.overview-list .service-icon { margin-bottom: 7px; }
+.overview-list li p { font-size: .81rem; line-height: 1.44; }
 .overview-list p, .section-lead, .trust-grid p, .service-detail p, .timeline p { color: var(--steel); font-size: .95rem; margin-top: 6px; }
 .overview-process { padding: clamp(16px, 3vw, 33px); background: var(--pale); border-top: 3px solid #e0a031; }
 .section-lead { margin-top: 11px; }
@@ -98,6 +102,8 @@ h3 { font-size: 1.05rem; }
 .page-note p { color: var(--steel); margin-top: 3px; font-size: .94rem; }
 .service-list { display: grid; gap: 15px; }
 .service-detail { display: grid; grid-template-columns: 1.1fr 1fr; gap: 17px clamp(25px, 7vw, 84px); padding: clamp(16px, 3.4vw, 34px); border: 1px solid var(--line); border-left: 3px solid #b17a1b; }
+.service-heading { display: flex; gap: 12px; align-items: center; }
+.service-heading .service-icon { flex: none; }
 .service-detail h2, .timeline h2 { font-size: clamp(1.34rem, 2.6vw, 1.9rem); letter-spacing: -.025em; }
 .service-detail .text-link { margin-top: 13px; }
 .check-list li { position: relative; padding: 8px 0 8px 22px; border-bottom: 1px solid var(--line); font-size: .91rem; }
@@ -122,6 +128,14 @@ summary::-webkit-details-marker { display: none; }
 summary::after { position: absolute; top: 9px; right: 3px; content: "+"; color: var(--blue); font-size: 1.25rem; }
 details[open] summary::after { content: "−"; }
 details p { color: var(--steel); margin: 0 22px 14px 0; font-size: .94rem; }
+
+/* Desktop windows around 1024–1536 CSS px are common at 125% zoom. */
+@media (min-width: 841px) {
+  .hero-grid { grid-template-columns: minmax(0, 1.02fr) minmax(0, 1fr); gap: clamp(28px, 4vw, 59px); padding-block: clamp(27px, 3.65vw, 55px); }
+  .hero-copy h1 { font-size: clamp(2.9rem, 4.7vw, 4.55rem); }
+  .hero-photo img { aspect-ratio: 1.52; }
+  .overview { grid-template-columns: minmax(0, 1.23fr) minmax(0, 1fr); gap: clamp(20px, 3.3vw, 52px); align-items: start; padding-block: clamp(30px, 3.9vw, 59px); }
+}
 
 @media (max-width: 840px) {
   .wrap { width: calc(100% - 44px); }
@@ -150,6 +164,13 @@ details p { color: var(--steel); margin: 0 22px 14px 0; font-size: .94rem; }
   .contact-inner { flex-direction: column; align-items: flex-start; }
   .page-hero-grid { gap: 21px; }
 }
+@media (max-width: 520px) {
+  .overview-list { grid-template-columns: minmax(0, 1fr); }
+  .overview-list a { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 4px 10px; align-items: center; }
+  .overview-list .service-icon { grid-row: span 2; margin: 0; }
+  .overview-list li p { margin: 0; }
+}
+
 @media (max-width: 365px) {
   .wrap { width: calc(100% - 28px); }
   .brand { gap: 7px; }

@@ -41,6 +41,8 @@ h3 { font-size: 1.05rem; }
 .button-nav, .button-primary { background: var(--navy); color: var(--white); }
 .button-nav:hover, .button-primary:hover { background: var(--blue); box-shadow: 0 4px 12px #12375826; }
 .button-nav { flex: none; padding: 10px 13px; }
+.button-outline { border-color: #9ab2c5; color: var(--navy); background: transparent; }
+.button-outline:hover { border-color: var(--blue); background: #e7f1f8; }
 .button-gold { background: var(--gold); color: #1a2a38; }
 .button-gold:hover { background: #ffdc94; }
 .text-link { display: inline-flex; gap: 8px; align-items: baseline; color: var(--blue); font-size: .92rem; font-weight: 750; text-underline-offset: 5px; text-decoration-color: #8aa8c0; transition: color 180ms ease, text-decoration-color 180ms ease; }

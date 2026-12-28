@@ -2,10 +2,5 @@
   "framework": null,
   "buildCommand": "node build.mjs",
   "installCommand": "",
-  "outputDirectory": "dist",
-  "functions": {
-    "api/resume-review.mjs": {
-      "maxDuration": 60
-    }
-  }
+  "outputDirectory": "dist"
 }

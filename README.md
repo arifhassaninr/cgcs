@@ -28,7 +28,3 @@ Four static pages with a shared stylesheet, a local hero image, and WhatsApp con
 | 13 | Redirects | If this replaces a live website, map each old address to its matching new page before adding permanent redirects. |
 | 14 | Speed | Run the production homepage and a service page through PageSpeed Insights in mobile mode. |
 | 15 | ChatGPT search crawler | The included `robots.txt` explicitly allows `OAI-SearchBot`. |
-
-## Grok résumé review
-
-Add `XAI_API_KEY` to your project's server-side Vercel environment variables and redeploy. The optional `XAI_MODEL` overrides the default `grok-4.7`. The review only works on Vercel (or using a function-capable local dev server), with an enabled xAI API account. It accepts PDF résumés up to 2 MB. The handler requests response storage to be disabled and attempts to delete the temporary xAI file after the request. Visitors must expressly consent before transmitting the PDF. Configure a rate-limit rule for POST requests to `/api/resume-review` before public promotion to control API usage.

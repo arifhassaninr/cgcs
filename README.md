@@ -28,3 +28,7 @@ Four static pages with a shared stylesheet, a local hero image, and WhatsApp con
 | 13 | Redirects | If this replaces a live website, map each old address to its matching new page before adding permanent redirects. |
 | 14 | Speed | Run the production homepage and a service page through PageSpeed Insights in mobile mode. |
 | 15 | ChatGPT search crawler | The included `robots.txt` explicitly allows `OAI-SearchBot`. |
+
+## Client preview
+
+The homepage follows the shared Gemini prototype, adapted to CGC branding. The form prepares a WhatsApp message for the visitor to review and send. The rest of the site retains full service, process, and verification pages. No backend or API key is needed.
